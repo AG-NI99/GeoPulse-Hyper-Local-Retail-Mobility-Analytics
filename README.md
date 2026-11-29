@@ -159,3 +159,21 @@ Work completed:
 - Used colour intensity to identify areas with higher and lower estimated business density.
 - Generated and saved the heatmap.
 Output: GeoPulse_Business_Density_Heatmap.png
+
+# 25th november 2026
+Work completed:
+- Identified the peak location from the KDE density surface.
+- Extracted its projected coordinates and converted them into latitude and longitude.
+- Identified the nearest road using spatial distance analysis.
+  
+**Peak density location
+15.53 m
+Distance to nearest road
+Detail	Result
+Latitude	22.552946
+Longitude	88.352981
+Nearest road	Mirza Ghalib Street
+Road type	Secondary
+Distance	15.53 metres
+
+Output: GeoPulse_Peak_Density_Location.csv
