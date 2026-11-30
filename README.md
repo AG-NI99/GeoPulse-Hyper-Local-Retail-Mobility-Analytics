@@ -177,3 +177,10 @@ Road type	Secondary
 Distance	15.53 metres
 
 Output: GeoPulse_Peak_Density_Location.csv
+
+# What I learned
+1. How Kernel Density Estimation (KDE) identifies geographical concentration patterns.
+2. How to identify peak density coordinates.
+3. How to convert projected coordinates into latitude and longitude.
+4. How to find the nearest road using spatial analysis.
+5. How to visualise density peaks and road proximity on a map.
