@@ -187,4 +187,10 @@ working on GeoPulse by completing by generating a KDE-based business density hea
 4. How to find the nearest road using spatial analysis.
 5. How to visualise density peaks and road proximity on a map.
 
-   
+# 28th november 2026
+Work completed:
+- Matched the 347 business records with their nearest roads.
+- Created a nearest_matches dataset.
+- Verified that the dataset contained 347 rows and 164 columns.
+- Extracted road names associated with business locations.
+- Analysed the number of businesses associated with different roads.
