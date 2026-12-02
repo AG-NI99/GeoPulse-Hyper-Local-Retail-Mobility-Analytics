@@ -178,9 +178,13 @@ Distance	15.53 metres
 
 Output: GeoPulse_Peak_Density_Location.csv
 
+working on GeoPulse by completing by generating a KDE-based business density heatmap using 347 geographical records to identify areas of higher business concentration. Identified the peak density location at latitude 22.552946 and longitude 88.352981. Through nearest-road analysis, found Mirza Ghalib Street (secondary road) at a distance of 15.53 metres. Saved the peak location details in `GeoPulse_Peak_Density_Location.csv` and created a visualisation showing the density peak, nearest road and connecting distance in `GeoPulse_Peak_Density_Map.png`.
+
 # What I learned
 1. How Kernel Density Estimation (KDE) identifies geographical concentration patterns.
 2. How to identify peak density coordinates.
 3. How to convert projected coordinates into latitude and longitude.
 4. How to find the nearest road using spatial analysis.
 5. How to visualise density peaks and road proximity on a map.
+
+   
