@@ -194,3 +194,26 @@ Work completed:
 - Verified that the dataset contained 347 rows and 164 columns.
 - Extracted road names associated with business locations.
 - Analysed the number of businesses associated with different roads.
+
+  # 30th november 2026
+  - Prepared a chart showing the top 15 roads by business count.
+- Compared business distribution across different roads.
+- Saved the visualisation as:
+GeoPulse_Top_15_Business_Roads.png
+
+# Business Distribution by Road Type
+   Work completed:
+- Analysed business locations according to their nearest road type.
+- Grouped the 347 locations by road classification.
+- Calculated the number of businesses associated with each road type.
+- Created a distribution chart.
+Results:
+Road type	Locations
+Secondary	143
+Tertiary	83
+Residential	46
+Primary	26
+Service	26
+Secondary link	23
+
+Output: GeoPulse_Road_Type_Distribution.png
