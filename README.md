@@ -217,3 +217,16 @@ Service	26
 Secondary link	23
 
 Output: GeoPulse_Road_Type_Distribution.png
+
+# 1st december 2026
+Work completed:
+- Created a cross-tabulation between business categories and road types.
+- Analysed how different business categories are distributed across road classifications.
+- Created a heatmap to visualise the relationship.
+Important results:
+Business category	Secondary	Tertiary	Residential
+Restaurant	34	22	9
+Hotel	16	15	6
+Fast food	14	12	10
+
+Output: GeoPulse_Category_RoadType_Heatmap.png.
