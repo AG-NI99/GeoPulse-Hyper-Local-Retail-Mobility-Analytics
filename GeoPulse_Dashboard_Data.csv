@@ -1,0 +1,348 @@
+Business_Name,Business_Category,Nearest_Road,Road_Type,Road_Distance_M,Latitude,Longitude,Distance_Category,Display_Name
+,fast_food,Chandni Chowk Street,residential,1.2640785531779537,22.5648376,88.3543888,Close proximity,Unnamed location
+Sunshine,clothes,Sudder Street,tertiary,1.372584376301544,22.5580061,88.3538936,Close proximity,Sunshine
+Mother Theresa gift shop,gift,Acharya Jagadish Chandra Bose Road,primary,1.4537199776607803,22.552824,88.363748,Close proximity,Mother Theresa gift shop
+Curd Corner,cafe,Sudder Street,tertiary,1.7847175101083532,22.5581343,88.3530887,Close proximity,Curd Corner
+Tegia Tea Center,tea,Mirza Ghalib Street,secondary,2.128701876202436,22.5559313,88.3545049,Close proximity,Tegia Tea Center
+,greengrocer,Mirza Ghalib Street,secondary,2.390725268562615,22.5527989,88.3530494,Close proximity,Unnamed location
+Mio Amore,pastry,Humayun Place,tertiary,2.5942472311443137,22.5605932,88.3517158,Close proximity,Mio Amore
+Thandai Dhaba,beverages,Muzaffar Ahmed Street,secondary,2.632892638313937,22.5537671,88.3546443,Close proximity,Thandai Dhaba
+INDEPENDENT INDIA,electronics,College Street,secondary,2.779048501036101,22.5650345,88.359411,Close proximity,INDEPENDENT INDIA
+Tours De Sundarbans,travel_agency,Tottie Lane,service,2.8234187219567306,22.5573204,88.3533799,Close proximity,Tours De Sundarbans
+Cyber Internet Cafe,computer,Tottie Lane,service,2.830398981656182,22.557371,88.3533816,Close proximity,Cyber Internet Cafe
+Shaw Ji Tea Shop,tea,Stuart Lane,service,2.919289696618098,22.557906,88.3542117,Close proximity,Shaw Ji Tea Shop
+Church items,gift,Acharya Jagadish Chandra Bose Road,primary,3.083398348351627,22.5526041,88.363677,Close proximity,Church items
+Hotel Green Star,hotel,Mirza Ghalib Street,secondary,3.0983201491160113,22.5558292,88.3544778,Close proximity,Hotel Green Star
+Kathleen Confectioner's,confectionery,Acharya Jagadish Chandra Bose Road,primary,3.1927201431536822,22.5417124,88.3485579,Close proximity,Kathleen Confectioner's
+Happy Birthday Wishes,supermarket,Madan Street,tertiary,3.317083550957731,22.5666449,88.3544854,Close proximity,Happy Birthday Wishes
+Chung king,dry_cleaning,Nandalal Bose Sarani,tertiary,3.9073801394847822,22.5472629,88.3502317,Close proximity,Chung king
+Modern Lodge,hotel,Stuart Lane,service,4.092905978320616,22.5574205,88.3543073,Close proximity,Modern Lodge
+Chandrani Pearls,jewelry,Sudder Street,tertiary,4.150247249167919,22.5582016,88.352536,Close proximity,Chandrani Pearls
+Georgian Inn,guest_house,Taltola Lane,residential,4.298640217647935,22.5595729,88.3618515,Close proximity,Georgian Inn
+Tea Junction,cafe,Eat Street,service,4.379282903790571,22.5605185,88.351773,Close proximity,Tea Junction
+New Arafat Restaurant & Cat,restaurant,Rafi Ahmad Kidwai Road,secondary,4.455863414040752,22.5563102,88.3572939,Close proximity,New Arafat Restaurant & Cat
+Nescafe,cafe,Eat Street,service,4.547219653239663,22.5602505,88.3517294,Close proximity,Nescafe
+Sikkim House,travel_agency,Prafulla Chandra Sen Sarani,residential,4.561534272363307,22.5488443,88.3514751,Close proximity,Sikkim House
+Super Fried Chicken,restaurant,Sudder Street,tertiary,4.5639432762640055,22.5579185,88.3542707,Close proximity,Super Fried Chicken
+Oxbridge,books,Acharya Jagadish Chandra Bose Road,primary,4.650485058624358,22.5562687,88.3649686,Close proximity,Oxbridge
+Manchow,fast_food,Eat Street,service,4.7988010117461455,22.5604289,88.351762,Close proximity,Manchow
+Nizam's,cafe,Hogg St,tertiary,4.859629023723755,22.5621436,88.3535384,Close proximity,Nizam's
+Dosa Express,fast_food,Eat Street,service,4.919520678430586,22.56032,88.3517448,Close proximity,Dosa Express
+,fast_food,AJC Bose Road,primary,5.039217928333655,22.5524896,88.3636672,Close proximity,Unnamed location
+Hotel Housez 43,hotel,Mirza Ghalib Street,secondary,5.060518355461276,22.5551685,88.3541865,Close proximity,Hotel Housez 43
+,hotel,Cowie Lane,service,5.204168023809179,22.5587383,88.3538561,Close proximity,Unnamed location
+MJ Infotech,mobile_phone,Mirza Ghalib Street,secondary,5.3588333167659306,22.5545928,88.3539444,Close proximity,MJ Infotech
+SN Shaw and BP Shaw,restaurant,Mirza Ghalib Street,secondary,5.676802129304462,22.5546358,88.3539654,Close proximity,SN Shaw and BP Shaw
+Photo shop,photo,Ho Chi Minh Sarani,residential,5.889935417726152,22.547125,88.351272,Close proximity,Photo shop
+,fast_food,Manjha Gali,residential,6.005649286565595,22.5534228,88.3617897,Close proximity,Unnamed location
+Amber Cafe,cafe,Sir William Jones Sarani,residential,6.038345374623735,22.5516985,88.3525878,Close proximity,Amber Cafe
+Gooptu Court,hotel,Prafulla Chandra Sen Sarani,residential,6.1117786211555085,22.5484098,88.3530663,Close proximity,Gooptu Court
+Timestar,hotel,Tottie Lane,service,6.202102336564075,22.557159,88.35346,Close proximity,Timestar
+1658,restaurant,Chowringhee Road,primary,6.265669308598415,22.561284,88.3509238,Close proximity,1658
+Shree Krishna Mistanna Bhandar140,fast_food,Bertram Street,tertiary,6.4272356899775565,22.5627857,88.3527928,Close proximity,Shree Krishna Mistanna Bhandar140
+Patna Hair Dressing Saloon,hairdresser,Surendra Nath Bannerjee Road,secondary,6.63852848852007,22.5610753,88.3596101,Close proximity,Patna Hair Dressing Saloon
+Kati Rolls,fast_food,Park Street,secondary,6.716933831263548,22.5542483,88.351339,Close proximity,Kati Rolls
+Sulemon & sons,clothes,Ho Chi Minh Sarani,residential,6.745606024980602,22.5471814,88.3507733,Close proximity,Sulemon & sons
+Bably's Fast Food,fast_food,Royd Street,tertiary,6.769140508022484,22.5525958,88.3559628,Close proximity,Bably's Fast Food
+Colors,beauty,Ho Chi Minh Sarani,residential,6.811463769000435,22.5470714,88.3526051,Close proximity,Colors
+B.C. Panda,tobacco,Camac Street,secondary_link,6.852392718514314,22.5487638,88.3536713,Close proximity,B.C. Panda
+,restaurant,Royd Street,tertiary,6.968951301119895,22.5526129,88.3559162,Close proximity,Unnamed location
+Arsalan,restaurant,Muzaffar Ahmed Street,secondary,7.046253711586109,22.5539364,88.354238,Close proximity,Arsalan
+Pizza Hut,restaurant,Sir William Jones Sarani,residential,7.093833504377028,22.5522894,88.3527676,Close proximity,Pizza Hut
+Taj Continental Restaurant,restaurant,Sudder Street,tertiary,7.175871291117076,22.5580809,88.3539162,Close proximity,Taj Continental Restaurant
+হোটেল প্যারাগন,hotel,Stuart Lane,service,7.3182553792760405,22.5573967,88.354116,Close proximity,হোটেল প্যারাগন
+,greengrocer,Rafi Ahmad Kidwai Road,secondary,7.334992997921825,22.5511614,88.3555472,Close proximity,Unnamed location
+Wow! Momo,fast_food,Bertram Street,tertiary,7.389611249905273,22.5600461,88.3519882,Close proximity,Wow! Momo
+Tiwari Pure Vegetarian Restaurant,restaurant,Bertram Street,tertiary,7.411173788444135,22.5624082,88.3524888,Close proximity,Tiwari Pure Vegetarian Restaurant
+KFC,fast_food,Sir William Jones Sarani,residential,7.5510891591389155,22.5521803,88.3527404,Close proximity,KFC
+The Food Bowl,fast_food,Humayun Place,tertiary,7.618213959706535,22.5605894,88.3514148,Close proximity,The Food Bowl
+KC Das Sweet Shop,confectionery,Jawaharlal Nehru Road,primary,7.652898339627581,22.56547,88.3515114,Close proximity,KC Das Sweet Shop
+"Shyamoli Yatri Paribahan WBSTC (Bus to Dhaka, Agatarla)",ticket,Marquis Street,tertiary,7.687444509868466,22.5565831,88.3556157,Close proximity,"Shyamoli Yatri Paribahan WBSTC (Bus to Dhaka, Agatarla)"
+Moghal Biryani,restaurant,Muzaffar Ahmed Street,secondary,7.757560933586249,22.5528511,88.3627796,Close proximity,Moghal Biryani
+Khalsa,restaurant,Madge Lane,residential,7.812538420153097,22.558779,88.352486,Close proximity,Khalsa
+Kasturi,restaurant,Sudder Street,tertiary,8.101631653859432,22.5580361,88.3542614,Close proximity,Kasturi
+Starters,fast_food,Rafi Ahmad Kidwai Road,secondary,8.130364200915716,22.551308,88.3556197,Close proximity,Starters
+Bistro By The Park,restaurant,Sir William Jones Sarani,residential,8.183193809884195,22.5514184,88.3523648,Close proximity,Bistro By The Park
+Jockey,clothes,Camac Street,secondary_link,8.701712413810618,22.5494613,88.3538685,Close proximity,Jockey
+Saima Restaurant,restaurant,Ashutosh Mukhejee Road,primary,8.713623958750086,22.5412729,88.347365,Close proximity,Saima Restaurant
+Blue Sky Cafe,restaurant,Sudder Street,tertiary,8.777511369139761,22.558079,88.353034,Close proximity,Blue Sky Cafe
+Aminia,restaurant,Hogg St,tertiary,8.817082709360431,22.5622659,88.3537378,Close proximity,Aminia
+,alcohol,Sudder Street,tertiary,8.866705916172796,22.5578268,88.3545953,Close proximity,Unnamed location
+Hotel VIP International,hotel,Mirza Ghalib Street,secondary,8.885652916012011,22.5546759,88.3540153,Close proximity,Hotel VIP International
+Veg restaurant,fast_food,Hungerford Street,residential,9.004313574452478,22.5448688,88.3545938,Close proximity,Veg restaurant
+MamaGoto,restaurant,Park Street,secondary,9.042613019636267,22.5517162,88.3535019,Close proximity,MamaGoto
+Blackberrys,clothes,Camac Street,secondary_link,9.072263083495098,22.5493929,88.3538539,Close proximity,Blackberrys
+Adidas,sports,Prafulla Chandra Sen Sarani,residential,9.142575875954437,22.5483269,88.3532681,Close proximity,Adidas
+Sood,clothes,Royd Street,tertiary,9.218860101961665,22.5532548,88.3534714,Close proximity,Sood
+Lenskart,optician,Camac Street,secondary_link,9.277074839585415,22.5491588,88.3536074,Close proximity,Lenskart
+Riyadh Guest House,guest_house,Collin Lane,residential,9.306512258234102,22.5555311,88.3560042,Close proximity,Riyadh Guest House
+Gitaanshi Communications,mobile_phone,Mirza Ghalib Street,secondary,9.351851919154084,22.5575574,88.3546077,Close proximity,Gitaanshi Communications
+Western Pop Music,music,Cowie Lane,service,9.376452857502303,22.5586096,88.3546863,Close proximity,Western Pop Music
+RG Cellulars,mobile_phone,Mirza Ghalib Street,secondary,9.563390764804225,22.553711,88.3534185,Close proximity,RG Cellulars
+Kathleen Confectioners,confectionery,Cowie Lane,service,9.609262535099766,22.5587866,88.3546259,Close proximity,Kathleen Confectioners
+Heaven Hotel,hotel,Acharya Jagadish Chandra Bose Road,primary,9.623851234441632,22.5534756,88.3638824,Close proximity,Heaven Hotel
+Domino's,fast_food,Humayun Place,tertiary,9.678462564847198,22.5605395,88.3516371,Close proximity,Domino's
+Peter Hu?,restaurant,Mirza Ghalib Street,secondary,9.702508795050509,22.5537973,88.353458,Close proximity,Peter Hu?
+The Eye Factor,optician,Rafi Ahmad Kidwai Road,secondary,9.723443223102475,22.5513786,88.3556662,Close proximity,The Eye Factor
+Shila,restaurant,Acharya Jagadish Chandra Bose Road,primary,9.808477945652173,22.5413075,88.3500109,Close proximity,Shila
+Ruchika,restaurant,Humayun Place,tertiary,9.892037558496055,22.5606952,88.351802,Close proximity,Ruchika
+The Friend's Home,restaurant,Humayun Place,tertiary,9.909150950782987,22.5607015,88.351758,Close proximity,The Friend's Home
+Radhuni Restaurant,restaurant,Mirza Ghalib Street,secondary,9.981899648179361,22.5569289,88.3547528,Close proximity,Radhuni Restaurant
+American Tourister,bag,Camac Street,secondary_link,10.094085429965066,22.5487998,88.3537125,Close proximity,American Tourister
+Celica,car,Park Street,secondary,10.1219919265224,22.5516063,88.3535789,Close proximity,Celica
+Krishna Fashions,clothes,Camac Street,secondary_link,10.209680009202192,22.5489543,88.3537517,Close proximity,Krishna Fashions
+Lin's Noodle King,fast_food,Muzaffar Ahmed Street,secondary,10.24436559761607,22.5536951,88.3582981,Close proximity,Lin's Noodle King
+Raj's Spanish Cafe,cafe,Sudder Street,tertiary,10.265490035588275,22.5580743,88.3541457,Close proximity,Raj's Spanish Cafe
+Jyoti Vihar,restaurant,Ho Chi Minh Sarani,residential,10.392618994634079,22.5471824,88.3505072,Close proximity,Jyoti Vihar
+Roll It Out,fast_food,Sir William Jones Sarani,residential,10.476230852132561,22.551651,88.352408,Close proximity,Roll It Out
+Corona,restaurant,Camac Street,secondary,10.573621542741767,22.550843,88.3540382,Close proximity,Corona
+The Chocolate Room,cafe,Rawdon Street,tertiary,10.586384590061805,22.543995,88.3583326,Close proximity,The Chocolate Room
+Trendz,beauty,Muzaffar Ahmed Street,secondary,10.780237198786216,22.5539393,88.354427,Close proximity,Trendz
+Zaranj,restaurant,Sudder Street,tertiary,10.86450471601071,22.558632,88.350717,Close proximity,Zaranj
+Haldiram's,fast_food,Jawaharlal Nehru Road,primary,10.892111549082262,22.5420415,88.3474925,Close proximity,Haldiram's
+Hotel Best Inn,hotel,Hogg St,tertiary,10.969075410893497,22.562199,88.3537303,Close proximity,Hotel Best Inn
+Cafe Coffee Day,cafe,Rawdon Street,tertiary,11.060165419869703,22.5437624,88.3582462,Close proximity,Cafe Coffee Day
+Camac Tyre House,tyres,Camac Street,secondary_link,11.063536644797464,22.5488519,88.353735,Close proximity,Camac Tyre House
+Haldiram's,fast_food,Eat Street,service,11.15684311335456,22.5603623,88.3515937,Close proximity,Haldiram's
+Sol,restaurant,Sudder Street,tertiary,11.163879660428746,22.5586286,88.350755,Close proximity,Sol
+Barista,cafe,Humayun Place,tertiary,11.173618853983077,22.5605463,88.3514908,Close proximity,Barista
+Oudh 1590,restaurant,KYD Street (previously Doctor Mohammad Ishaque Road),tertiary,11.20965896862426,22.5558309,88.3507366,Close proximity,Oudh 1590
+Mocambo,restaurant,Mirza Ghalib Street,secondary,11.222289547957669,22.5532467,88.3531768,Close proximity,Mocambo
+New Super Guest House,hotel,Stuart Lane,service,11.296296012157995,22.5577937,88.354294,Close proximity,New Super Guest House
+Sapphire Suites,hotel,Fenwick Bazar Street,residential,11.329183219454523,22.5594108,88.3537926,Close proximity,Sapphire Suites
+More,supermarket,Mirza Ghalib Street,secondary,11.33895828958128,22.5572596,88.3547888,Close proximity,More
+Hotel Angina,hotel,Marquis Street,tertiary,11.3618121883963,22.5566489,88.3549997,Close proximity,Hotel Angina
+Sasha,clothes,Mirza Ghalib Street,secondary,11.451629334112528,22.5562522,88.3547158,Close proximity,Sasha
+Mittal Gold and Silvers,jewelry,Short Street,residential,11.657143285999446,22.5479314,88.3535194,Close proximity,Mittal Gold and Silvers
+Shila International,hotel,Acharya Jagadish Chandra Bose Road,primary,11.734890969748223,22.5412928,88.3499599,Close proximity,Shila International
+Braganzas,musical_instrument,Mirza Ghalib Street,secondary,11.770569242100104,22.555102,88.3539755,Close proximity,Braganzas
+Lemos,fabric,Mirza Ghalib Street,secondary,11.771247158695891,22.5560632,88.3544101,Close proximity,Lemos
+Empire Guest House,hotel,Stuart Lane,service,11.804610727064517,22.5577593,88.3542992,Close proximity,Empire Guest House
+Bose,hifi,Chowringhee Road,secondary,11.849580802128962,22.5556674,88.3503755,Close proximity,Bose
+Hotel Pushpak International,hotel,Mirza Ghalib Street,secondary,11.917243067001616,22.555981,88.3543788,Close proximity,Hotel Pushpak International
+The Golden Spoon,fast_food,Sir William Jones Sarani,residential,12.089349992207193,22.5519786,88.3524857,Close proximity,The Golden Spoon
+Khalique,restaurant,Marquis Street,tertiary,12.132787666521779,22.5567426,88.3538825,Close proximity,Khalique
+KFC,fast_food,Humayun Place,tertiary,12.21734472997475,22.5605313,88.3515299,Close proximity,KFC
+Calcutta Digital,copyshop,Ho Chi Minh Sarani,residential,12.257214241687839,22.5471227,88.3508389,Close proximity,Calcutta Digital
+Hotel and Pure Milk Emporium,dairy,Rafi Ahmad Kidwai Road,secondary,12.26556524000298,22.5531582,88.3565078,Close proximity,Hotel and Pure Milk Emporium
+Tung Fong,restaurant,Mirza Ghalib Street,secondary,12.284609034924781,22.5533895,88.3532362,Close proximity,Tung Fong
+Contemporary Equipment and Enterprises Private Limited,trade,Eliot Road,tertiary,12.294072015661525,22.5525323,88.3562756,Close proximity,Contemporary Equipment and Enterprises Private Limited
+Hunger Street,fast_food,Rafi Ahmad Kidwai Road,secondary,12.316025417540581,22.5505406,88.3553144,Close proximity,Hunger Street
+Amazing Lassi Stall,fast_food,Esplanade Row East,secondary,12.35461254414536,22.565726,88.3506294,Close proximity,Amazing Lassi Stall
+Burger King,fast_food,Eat Street,service,12.380952516666062,22.5602933,88.35157,Close proximity,Burger King
+Astoria Hotel,hotel,Sudder Street,tertiary,12.400825041629403,22.558046,88.3544446,Close proximity,Astoria Hotel
+Kulture - Specialty Coffee & Bistro,cafe,Chowringhee Road,secondary,12.458087891411726,22.555764,88.350392,Close proximity,Kulture - Specialty Coffee & Bistro
+Mr. Veggie,fast_food,Ho Chi Minh Sarani,residential,12.473648696242503,22.5473301,88.3509795,Close proximity,Mr. Veggie
+Hotel Gulshan International,hotel,Rafi Ahmad Kidwai Road,secondary,12.568522378643765,22.5528667,88.3561061,Close proximity,Hotel Gulshan International
+Continental Guest House,hotel,Stuart Lane,service,12.603205868544254,22.5577815,88.3543068,Close proximity,Continental Guest House
+Peter Cat,restaurant,Sir William Jones Sarani,residential,12.631108453872008,22.5524479,88.3526151,Close proximity,Peter Cat
+Kareem's,restaurant,Muzaffar Ahmed Street,secondary,12.661820318507953,22.5540188,88.354012,Close proximity,Kareem's
+"Hot Chips, Wood Street",fast_food,Wood Street,residential,12.730921872097579,22.5475583,88.3541763,Close proximity,"Hot Chips, Wood Street"
+KFC;Sacred Heart Catholic Church,fast_food;place_of_worship,Eat Street,service,12.850360550612361,22.5604551,88.3515927,Close proximity,KFC;Sacred Heart Catholic Church
+Centrepoint Guesthouse,hotel,Mirza Ghalib Street,secondary,12.885285669440814,22.5583663,88.3546394,Close proximity,Centrepoint Guesthouse
+Hotel Kempton,hotel,Marquis Street,tertiary,12.936442157934428,22.5565659,88.3540897,Close proximity,Hotel Kempton
+Dawat,restaurant,Camac Street,secondary_link,13.107251212094052,22.545692,88.3528932,Close proximity,Dawat
+Waffle Wallah,fast_food,Sir William Jones Sarani,residential,13.202681743839266,22.5525948,88.3526504,Close proximity,Waffle Wallah
+Gatha,clothes,Camac Street,secondary_link,13.23588088317878,22.5476805,88.3534508,Close proximity,Gatha
+Bombay Toastee,fast_food,Sir William Jones Sarani,residential,13.429535013956011,22.5525609,88.35264,Close proximity,Bombay Toastee
+Hindustan Enterprises,bathroom_furnishing,Rafi Ahmad Kidwai Road,secondary,13.432274177407233,22.551071,88.3555701,Close proximity,Hindustan Enterprises
+Rajdhani,restaurant,Park Street,secondary,13.493380007728394,22.5536207,88.3520567,Close proximity,Rajdhani
+Grill and Chill,fast_food,Rafi Ahmad Kidwai Road,secondary,13.522375683792145,22.5519801,88.3559754,Close proximity,Grill and Chill
+Skoda Showroon,car,Acharya Jagadish Chandra Bose Road,primary,13.566020348757888,22.5507037,88.3627292,Close proximity,Skoda Showroon
+Kashmir Arts Gallery,clothes,Sir William Jones Sarani,residential,13.628667489599577,22.5525153,88.3526247,Close proximity,Kashmir Arts Gallery
+Astoria Hotel,hotel,Sudder Street,tertiary,13.63536857162617,22.5580871,88.3542597,Close proximity,Astoria Hotel
+Oasis,restaurant,Park Street,secondary,13.677001210203457,22.5532246,88.3524637,Close proximity,Oasis
+Mi Home,mobile_phone,Camac Street,secondary_link,13.702323237853097,22.5502134,88.3538418,Close proximity,Mi Home
+Wills Lifestyle,clothes,Shakespeare Sarani,secondary,13.704023934612493,22.5453851,88.3524824,Close proximity,Wills Lifestyle
+Koshe Kosha,restaurant,Muzaffar Ahmed Street,secondary,13.71569596881651,22.5537095,88.3544382,Close proximity,Koshe Kosha
+Gaylord's,restaurant,Sudder Street,tertiary,13.722633122694692,22.558407,88.352278,Close proximity,Gaylord's
+Mumuso,variety_store,Park Street,secondary,13.726339031107246,22.553175,88.3525146,Close proximity,Mumuso
+Hotel Galaxy,hotel,Stuart Lane,service,13.73563270636176,22.5572624,88.3542605,Close proximity,Hotel Galaxy
+Bengal Hyundai,car,Mirza Ghalib Street,secondary,13.748070473988614,22.5535094,88.3532783,Close proximity,Bengal Hyundai
+Rahees Hair Studio,beauty,Park Street,secondary,13.785130296449983,22.5506437,88.3547168,Close proximity,Rahees Hair Studio
+"Green Line Paribahan (Bus to Khulna, Dhaka)",ticket,Marquis Street,tertiary,13.844877750712373,22.5564825,88.3559102,Close proximity,"Green Line Paribahan (Bus to Khulna, Dhaka)"
+The Sleep Company,bed,Camac Street,secondary_link,13.987757972872025,22.5503544,88.3538746,Close proximity,The Sleep Company
+Monkey Bar,bar,Camac Street,secondary,14.008582816950856,22.5442927,88.3522127,Close proximity,Monkey Bar
+Ilish,restaurant,Park Street,secondary,14.046599810647283,22.5501731,88.3552148,Close proximity,Ilish
+Jubilee Stores Private Limited,alcohol,Park Street,secondary,14.069909389329943,22.5532034,88.3524906,Close proximity,Jubilee Stores Private Limited
+Flury's,confectionery,Park Street,secondary,14.07422196095803,22.5527324,88.3525899,Close proximity,Flury's
+Bahrisons Booksellers Kolkata,books,Park Street,secondary,14.116099918343048,22.5546862,88.3506244,Close proximity,Bahrisons Booksellers Kolkata
+Don Giovanni's Pizza,restaurant,Mirza Ghalib Street,secondary,14.214206806559964,22.5531757,88.3534139,Close proximity,Don Giovanni's Pizza
+Topsel Toyota,car,Park Street,secondary,14.239298822629438,22.55313,88.3525667,Close proximity,Topsel Toyota
+Brother's snacks,fast_food,Humayun Place,tertiary,14.312795477818655,22.5605413,88.3513215,Close proximity,Brother's snacks
+Zebra Home Decor,interior_decoration,Muzaffar Ahmed Street,secondary,14.31816626334377,22.5537235,88.3543427,Close proximity,Zebra Home Decor
+Hotel Capella,hotel,Rafi Ahmad Kidwai Road,secondary,14.420416067979405,22.5516957,88.3558574,Close proximity,Hotel Capella
+Fire and Ice,restaurant,Prafulla Chandra Sen Sarani,residential,14.428668484286073,22.5496197,88.3493166,Close proximity,Fire and Ice
+Aura Hotel,hotel,Mirza Ghalib Street,secondary,14.465576277495053,22.5621413,88.3550959,Close proximity,Aura Hotel
+AB's Absolute Barbeques,fast_food,Park Street,secondary,14.509687425135654,22.5544201,88.3508854,Close proximity,AB's Absolute Barbeques
+Bata,shoes,Chowringhee Place,tertiary,14.520329855738215,22.5620729,88.3511768,Close proximity,Bata
+Cafe Coffee Day,cafe,Park Street,secondary,14.604930940835116,22.5529926,88.3527098,Close proximity,Cafe Coffee Day
+The Thai Aura Spa,beauty,Mirza Ghalib Street,secondary,14.672414723851713,22.5530177,88.3533405,Close proximity,The Thai Aura Spa
+Giva,jewelry,Camac Street,secondary_link,14.756493181979655,22.5476356,88.3534538,Close proximity,Giva
+GO COLORS,clothes,Camac Street,secondary_link,14.775636132978985,22.5478406,88.3535099,Close proximity,GO COLORS
+Balaram Mullick and Radharaman Mullick,confectionery,Park Street,secondary,14.814543620277012,22.5522399,88.353005,Close proximity,Balaram Mullick and Radharaman Mullick
+Lille,pastry,Park Street,secondary,14.819331898261696,22.5529768,88.3523341,Close proximity,Lille
+RK Shaw,tobacco,Park Street,secondary,14.838711849656839,22.5529615,88.3527442,Close proximity,RK Shaw
+Bar-B-Q,restaurant,Park Street,secondary,14.897356437483174,22.5529418,88.3527648,Close proximity,Bar-B-Q
+Philips Arena,electronics,Mirza Ghalib Street,secondary,14.906017460337537,22.5530633,88.3533656,Close proximity,Philips Arena
+Biswa Bangla,clothes,Park Street,secondary,14.913623733793635,22.5539909,88.3517053,Close proximity,Biswa Bangla
+Cha Bar,cafe,Park Street,secondary,14.934506814471188,22.5538473,88.3518492,Close proximity,Cha Bar
+,clothes,Camac Street,secondary_link,14.960929158904582,22.549105,88.353536,Close proximity,Unnamed location
+Wow! Momo,fast_food,Park Street,secondary,14.965449416237174,22.5528507,88.3528567,Close proximity,Wow! Momo
+Firstcry,baby_goods,Nellie Sengupta Sarani,tertiary,14.989816598320436,22.559675,88.3518389,Close proximity,Firstcry
+Moulin Rouge,restaurant,Park Street,secondary,15.030421399389741,22.5533015,88.3524021,Needs review,Moulin Rouge
+Kirti Electronics,electronics,Royd Street,tertiary,15.030703847317652,22.5527163,88.3558357,Needs review,Kirti Electronics
+Optima Infotech,electronics,Park Street,secondary,15.056958116939384,22.5511842,88.3538745,Needs review,Optima Infotech
+Bar-B-Que,restaurant,Park Street,secondary,15.284201044515775,22.5530816,88.3526293,Needs review,Bar-B-Que
+Astoria Hotel,hotel,Sudder Street,tertiary,15.317635151575264,22.5581007,88.354271,Needs review,Astoria Hotel
+Maria,hotel,Stuart Lane,service,15.354041837778702,22.5576923,88.3540356,Needs review,Maria
+W,clothes,Camac Street,secondary_link,15.398875583189026,22.548978,88.3535021,Needs review,W
+Oxford Bookstore,books,Park Street,secondary,15.416748488566338,22.553882,88.3518209,Needs review,Oxford Bookstore
+Shaw Guest House,guest_house,Abdul Halim Ln,tertiary,15.417940132676721,22.5564054,88.3645242,Needs review,Shaw Guest House
+MD Mustaq,tobacco,Royd Street,tertiary,15.470129213462931,22.55307,88.3538548,Needs review,MD Mustaq
+,hotel,Shakespeare Sarani,secondary,15.4746646619209,22.5438508,88.3615699,Needs review,Unnamed location
+Wow! Momo,fast_food,Humayun Place,tertiary,15.618144569203151,22.5605007,88.3515266,Needs review,Wow! Momo
+Bata,shoes,Nellie Sengupta Sarani,tertiary,15.777291236540917,22.559331,88.3522136,Needs review,Bata
+I ❤️ Haldiram,fast_food,Anandi Lal Poddar Sarani,tertiary,15.79550105638042,22.552702,88.3511371,Needs review,I ❤️ Haldiram
+Hair and Skin Care Salon,beauty,Sir William Jones Sarani,residential,16.00440150045594,22.551554,88.3523247,Needs review,Hair and Skin Care Salon
+Yamaha Music Square,musical_instrument,Camac Street,secondary,16.102803770231123,22.5418884,88.3518636,Needs review,Yamaha Music Square
+Lenskart,optician,Camac Street,secondary_link,16.131966892033983,22.5491707,88.3535419,Needs review,Lenskart
+Café Harmony,cafe,Royd Street,tertiary,16.336547720924745,22.552898,88.3543572,Needs review,Café Harmony
+Barbeque Nation,restaurant,Park Street,secondary,16.355903849140027,22.5510505,88.3539733,Needs review,Barbeque Nation
+,tobacco,Park Street,secondary,16.35864143780621,22.5537528,88.3519626,Needs review,Unnamed location
+Starbucks,cafe,Park Street,secondary,16.414615952667457,22.5524307,88.3532304,Needs review,Starbucks
+Idlygo,restaurant,Shakespeare Sarani,secondary,16.46351757306363,22.5446896,88.3552612,Needs review,Idlygo
+Bhagirathi Guest House,hotel,Sudder Street,tertiary,16.516538608018728,22.5577856,88.3544156,Needs review,Bhagirathi Guest House
+Westside,clothes,Mirza Ghalib Street,secondary,16.528120187453517,22.5536013,88.3536437,Needs review,Westside
+Magnolia Gondhoraj,restaurant,Park Street,secondary,16.530029198126115,22.5533178,88.3519612,Needs review,Magnolia Gondhoraj
+Kalman cold storage,butcher,Cowie Lane,service,16.568975745210448,22.5585565,88.3545364,Needs review,Kalman cold storage
+The Accord,restaurant,Royd Street,tertiary,16.585986749487272,22.5529317,88.3542465,Needs review,The Accord
+Nature's Basket,supermarket,Park Street,secondary,16.611445736931593,22.5526687,88.3526197,Needs review,Nature's Basket
+Fasttrack,yes,Park Street,secondary,16.636127749495852,22.5520725,88.3531189,Needs review,Fasttrack
+Cafe Coffee Day,cafe,Shakespeare Sarani,secondary,16.690031641119614,22.544679,88.3553121,Needs review,Cafe Coffee Day
+Lytton Hotel,hotel,Madge Lane,residential,16.69161337559332,22.5584642,88.3523352,Needs review,Lytton Hotel
+Manik Chand Jewellers,jewelry,Camac Street,secondary_link,16.722749880234087,22.5483679,88.3536722,Needs review,Manik Chand Jewellers
+Blue Tokai Coffee Roasters,cafe,Park Street,secondary,16.762154030717888,22.5546698,88.3506052,Needs review,Blue Tokai Coffee Roasters
+Subway,fast_food,Mirza Ghalib Street,secondary,16.80438008422133,22.5528863,88.3532982,Needs review,Subway
+The Corporate,hotel,Royd Street,tertiary,16.820640810731923,22.5529126,88.3542982,Needs review,The Corporate
+Javed Habib,beauty,Ho Chi Minh Sarani,residential,16.83175680623491,22.5471793,88.3524734,Needs review,Javed Habib
+Hotel Maria,hotel,Stuart Lane,service,16.861573031443037,22.5576843,88.354021,Needs review,Hotel Maria
+Linen Club,clothes,Camac Street,secondary_link,16.92524322670573,22.5495913,88.3539857,Needs review,Linen Club
+Golden Dragon,restaurant,Mirza Ghalib Street,secondary,16.977033912874578,22.5529427,88.353328,Needs review,Golden Dragon
+Wow! China Diner,fast_food,Park Street,secondary,17.06100218402357,22.5529245,88.352811,Needs review,Wow! China Diner
+Fairlawn Hotel,hotel,Madge Lane,residential,17.107935106686227,22.5584436,88.352665,Needs review,Fairlawn Hotel
+Trincas,restaurant,Park Street,secondary,17.208935804717097,22.5541391,88.3515875,Needs review,Trincas
+Barista,cafe,Park Street,secondary,17.22668624640701,22.5528998,88.3528378,Needs review,Barista
+Hard Rock Cafe,restaurant,Park Street,secondary,17.394474348250345,22.552346,88.3533112,Needs review,Hard Rock Cafe
+Hot Kati Roll,restaurant,Park Street,secondary,17.412352190544045,22.5548233,88.3509058,Needs review,Hot Kati Roll
+OYO Novus Guest House,hotel,Cockburn Lane,service,17.442006334044063,22.5535002,88.3552064,Needs review,OYO Novus Guest House
+Bingsha Shatabdi,books,Park Street,secondary,17.467685608363055,22.5508728,88.3545499,Needs review,Bingsha Shatabdi
+Decathlon,sports,Shakespeare Sarani,secondary,17.554935678533603,22.54388,88.3610496,Needs review,Decathlon
+,motorcycle,Shakespeare Sarani,secondary,17.646135549514618,22.5443298,88.3598492,Needs review,Unnamed location
+Park Royale,hotel,Mother Teresa Sarani,primary,17.656400124448602,22.5452312,88.3631449,Needs review,Park Royale
+Hotel Sidheshwari Ashram,restaurant,Mirza Ghalib Street,secondary,17.711550653426812,22.5612587,88.3552978,Needs review,Hotel Sidheshwari Ashram
+Silver Grill,restaurant,Park Street,secondary,17.85547072169031,22.5528604,88.3524108,Needs review,Silver Grill
+Biggies Burgers ‘n’ More,restaurant,Anandi Lal Poddar Sarani,tertiary,17.96856729112556,22.5497952,88.3503077,Needs review,Biggies Burgers ‘n’ More
+Tanishq,jewelry,Park Street,secondary,17.969604356503773,22.5523112,88.3533465,Needs review,Tanishq
+Udta Punjab Dhaba,fast_food,Mirza Ghalib Street,secondary,17.999460755020706,22.5531688,88.353451,Needs review,Udta Punjab Dhaba
+More,supermarket,Eliot Road,tertiary,18.04322969372053,22.5504711,88.36188,Needs review,More
+Big Max,restaurant,Anandi Lal Poddar Sarani,tertiary,18.14593941488495,22.5537703,88.351111,Needs review,Big Max
+Samsonite,bag,Park Street,secondary,18.186828661262055,22.552127,88.3534989,Needs review,Samsonite
+One Step Up,restaurant,Park Street,secondary,18.196203303669968,22.5529535,88.3523126,Needs review,One Step Up
+India's Hobby Centre,toys,Anandi Lal Poddar Sarani,tertiary,18.20765495050378,22.5538268,88.3511271,Needs review,India's Hobby Centre
+monovilla hotrl,hotel,Doctor Lane,tertiary,18.211741437649685,22.5570635,88.364729,Needs review,monovilla hotrl
+Park Victoria Guest House,hotel,Muzaffar Ahmed Street,secondary,18.412725957664048,22.5540708,88.3540151,Needs review,Park Victoria Guest House
+Hotel Great Western,hotel,Park Street,secondary,18.51693955821197,22.5546531,88.3510907,Needs review,Hotel Great Western
+Hotel Emirates,hotel,KYD Street (previously Doctor Mohammad Ishaque Road),tertiary,18.762291977777075,22.5559657,88.3537574,Needs review,Hotel Emirates
+Perfection,fabric,Anandi Lal Poddar Sarani,tertiary,18.79518466368907,22.5539323,88.3511524,Needs review,Perfection
+Reliance Digital,electronics,Mirza Ghalib Street,secondary,18.864641111814716,22.5526324,88.3531944,Needs review,Reliance Digital
+Helios,watches,Park Street,secondary,18.919850302195726,22.5509267,88.3545193,Needs review,Helios
+Golden Apple,hotel,Sudder Street,tertiary,19.186278293956516,22.5582239,88.3536985,Needs review,Golden Apple
+Floriana,restaurant,Anandi Lal Poddar Sarani,tertiary,19.365878642183333,22.5530706,88.3512822,Needs review,Floriana
+Russell Punjabi Dhaba,fast_food,Anandi Lal Poddar Sarani,tertiary,19.380327370549978,22.5498352,88.3499431,Needs review,Russell Punjabi Dhaba
+,bag,Park Street,secondary,19.53658035704277,22.5520813,88.3535525,Needs review,Unnamed location
+Tea Junction,cafe,Park Street,secondary,19.543312126827917,22.5510748,88.3543936,Needs review,Tea Junction
+Pâtisserie,bakery,Anandi Lal Poddar Sarani,tertiary,19.630570508725977,22.5530332,88.3512738,Needs review,Pâtisserie
+Maruti Suzuki,car,Park Street,secondary,19.663738875106457,22.5525361,88.3531843,Needs review,Maruti Suzuki
+Waldorf,restaurant,Anandi Lal Poddar Sarani,tertiary,19.66436381137181,22.5531699,88.3513146,Needs review,Waldorf
+Scotts Private Limited,alcohol,Anandi Lal Poddar Sarani,tertiary,19.81194684918925,22.5532365,88.3513358,Needs review,Scotts Private Limited
+Taco Bell,fast_food,Anandi Lal Poddar Sarani,tertiary,19.83563120530733,22.5540245,88.3511692,Needs review,Taco Bell
+Capital Hotel,hotel,Tottie Lane,service,19.873787579485146,22.5574202,88.3532175,Needs review,Capital Hotel
+Street food stalls,restaurant,Camac Street,secondary,19.93049142250336,22.5422241,88.3516001,Needs review,Street food stalls
+,toys,Hogg St,tertiary,19.953200147623573,22.5620205,88.3533237,Needs review,Unnamed location
+Park Street Hotel,hotel,Park Street,secondary,20.02309592076624,22.5546126,88.3511512,Needs review,Park Street Hotel
+Hotel Neelam,hotel,KYD Street (previously Doctor Mohammad Ishaque Road),tertiary,20.06061570967229,22.5559726,88.3539841,Needs review,Hotel Neelam
+Cha Bar,coffee,Park Street,secondary,20.18644789852514,22.5538941,88.3518721,Needs review,Cha Bar
+Gabber's Bar and Kitchen,restaurant,Ho Chi Minh Sarani,residential,20.310908248757357,22.5474409,88.3506739,Needs review,Gabber's Bar and Kitchen
+Govinda's,restaurant,Uttam Kumar Sarani,residential,20.432359904238268,22.5437593,88.3536486,Needs review,Govinda's
+OSL Bajaj,motorcycle,Acharya Jagadish Chandra Bose Road,primary,20.43265238389486,22.5411063,88.3520395,Needs review,OSL Bajaj
+Domino's,fast_food,Park Street,secondary,20.819062686291524,22.5542336,88.3509882,Needs review,Domino's
+Reebok,clothes,Chowringhee Road,primary,21.24238325517764,22.5619288,88.3511449,Needs review,Reebok
+Adidas,sports,Chowringhee Road,primary,21.24774616125856,22.5618212,88.3511325,Needs review,Adidas
+Nike,clothes,Chowringhee Road,primary,21.262081416384863,22.5618943,88.3511411,Needs review,Nike
+Camac Square,mall,Camac Street,secondary_link,21.593043530809325,22.5477717,88.3535595,Needs review,Camac Square
+Zudio,clothes,Park Street,secondary,21.626696424112545,22.5547881,88.3503649,Needs review,Zudio
+Lenskart,optician,Shakespeare Sarani,secondary,21.690858060715083,22.5459105,88.349196,Needs review,Lenskart
+Pantaloons,clothes,Camac Street,secondary_link,21.787271095578213,22.5465598,88.3532278,Needs review,Pantaloons
+The web cafe,computer,Acharya Jagadish Chandra Bose Road,primary,22.007407914769267,22.5528719,88.3635238,Needs review,The web cafe
+Nemichand Bamalwa & Sons (J) Park Street,jewelry,Park Street,secondary,22.035128066204173,22.5488813,88.3584853,Needs review,Nemichand Bamalwa & Sons (J) Park Street
+Westside,clothes,Camac Street,secondary_link,22.279835516959558,22.5470126,88.3533609,Needs review,Westside
+The Myx,bar,Sir William Jones Sarani,residential,22.32185585501479,22.5520527,88.352852,Needs review,The Myx
+Cafe Coffee Day,cafe,Camac Street,secondary_link,23.05815160721512,22.5456757,88.3525236,Needs review,Cafe Coffee Day
+Kusum Rolls,fast_food,Park Street,secondary,23.37512143250113,22.5535422,88.3522664,Needs review,Kusum Rolls
+Decathlon,sports,Shakespeare Sarani,secondary,23.543356730830023,22.543794,88.3613923,Needs review,Decathlon
+,fast_food,Corporation Pl,tertiary,23.562694666760905,22.5613064,88.3548313,Needs review,Unnamed location
+Vardan,mall,Short Street,residential,24.654890744350553,22.5482205,88.3537676,Needs review,Vardan
+Tulip Inn Kolkata - Park Street,hotel,Acharya Jagadish Chandra Bose Road,primary,24.963520740256396,22.5462282,88.3616041,Needs review,Tulip Inn Kolkata - Park Street
+Sunflower Guest House,guest_house,Royd Street,tertiary,25.10042399464144,22.5531805,88.3547073,Needs review,Sunflower Guest House
+Bata,shoes,Camac Street,secondary_link,25.122772776951837,22.5481213,88.3531807,Needs review,Bata
+Skylark,hairdresser,Acharya Jagadish Chandra Bose Road,primary,25.97728468359911,22.5409456,88.3540924,Needs review,Skylark
+Teej,restaurant,KYD Street (previously Doctor Mohammad Ishaque Road),tertiary,26.240856325525616,22.5556205,88.3524059,Needs review,Teej
+Gangaur,restaurant,Anandi Lal Poddar Sarani,tertiary,26.656051114648182,22.5526466,88.3506926,Needs review,Gangaur
+The Senator,hotel,Victoria Terrace,residential,26.996986060592516,22.542823,88.3522655,Needs review,The Senator
+Sunset,restaurant,Sudder Street,tertiary,27.00474392816796,22.5585521,88.3521331,Needs review,Sunset
+Simpark Mall,mall,Fenwick Bazar Street,residential,27.183477923771022,22.5597288,88.3534532,Needs review,Simpark Mall
+Mio Amore,bakery,Anandi Lal Poddar Sarani,tertiary,27.46282948849115,22.5527393,88.3507119,Needs review,Mio Amore
+Big Bazaar,supermarket,Surendra Nath Banerjee Road,secondary,27.703455763284758,22.5635423,88.3518097,Needs review,Big Bazaar
+,tea,Park Street,secondary,28.400957757282733,22.5535711,88.3523042,Needs review,Unnamed location
+Kwality,restaurant,Park Street,secondary,28.55038197659783,22.5538726,88.3520046,Needs review,Kwality
+Spices and Sauces,cafe,Ho Chi Minh Sarani,residential,28.686328309784326,22.5473767,88.3517657,Needs review,Spices and Sauces
+Backpacker's Park,hotel,Park Street,secondary,29.813982360291423,22.5532416,88.3526617,Needs review,Backpacker's Park
+Earthcare Bookstore,books,Prafulla Chandra Sen Sarani,residential,30.048018792680082,22.5494224,88.3505844,Manual inspection,Earthcare Bookstore
+,fast_food,Park Street,secondary,30.32999099386414,22.5535847,88.3523162,Manual inspection,Unnamed location
+Exide,confectionery,Ashutosh Mukhejee Road,primary,30.777249963209748,22.5410524,88.3468077,Manual inspection,Exide
+,ticket,Cathedral Road,secondary,31.050689846706877,22.5449854,88.3466376,Manual inspection,Unnamed location
+Baptist Missionary Society,guest_house,Acharya Jagadish Chandra Bose Road,primary,31.56697447509678,22.5516943,88.3629465,Manual inspection,Baptist Missionary Society
+Raj's Spanish Restaurant,restaurant,Cowie Lane,service,31.567429009900316,22.5583658,88.3541137,Manual inspection,Raj's Spanish Restaurant
+Lazzy Panda,bar,Park Street,secondary,31.728451366571203,22.5507041,88.3548915,Manual inspection,Lazzy Panda
+The Peerless Inn,hotel,Chowringhee Place,tertiary,31.99353072091917,22.5624378,88.3515713,Manual inspection,The Peerless Inn
+Camac Car Bazar,car,Camac Street,secondary,33.35390987423159,22.5441562,88.3526502,Manual inspection,Camac Car Bazar
+Digha Ticket Booking Counter,ticket,Rani Rashmoni Avenue,secondary,33.40443845464868,22.5635991,88.3496971,Manual inspection,Digha Ticket Booking Counter
+The Park,hotel,Park Street,secondary,33.96895815120202,22.5540837,88.3518654,Manual inspection,The Park
+Mondal Stores,cosmetics,Nellie Sengupta Sarani,tertiary,36.79757256228977,22.5597297,88.35274,Manual inspection,Mondal Stores
+Namkhana Ticket Booking Counter,ticket,Rani Rashmoni Avenue,secondary,37.64350416114002,22.5635657,88.3496743,Manual inspection,Namkhana Ticket Booking Counter
+Lytton Hotel,hotel,Sudder Street,tertiary,38.312287428703684,22.5586641,88.3520782,Manual inspection,Lytton Hotel
+Central Bed & Breakfast,hotel,Lansdowne Road (Sarat Bose Road),secondary,38.39640475789615,22.5400465,88.3543251,Manual inspection,Central Bed & Breakfast
+Saha Design Shop,clothes,Mirza Ghalib Street,secondary,38.65845393976552,22.5540762,88.3532827,Manual inspection,Saha Design Shop
+Happy Ta,tattoo,Fenwick Bazar Street,residential,38.91649135646439,22.559749,88.3533408,Manual inspection,Happy Ta
+Paramount Hotel,hotel,Mirza Ghalib Street,secondary,39.645388175713585,22.5558181,88.3548488,Manual inspection,Paramount Hotel
+Carpe Diem,restaurant,Sir William Jones Sarani,residential,39.98040880668527,22.5522713,88.3522881,Manual inspection,Carpe Diem
+Juice Salon,cosmetics,Pretoria Strret,residential,43.10052087212229,22.544304,88.3518125,Manual inspection,Juice Salon
+Haldia Ticket Booking Counter,ticket,Rani Rashmoni Avenue,secondary,45.33671684494143,22.5635521,88.3494759,Manual inspection,Haldia Ticket Booking Counter
+Hotel Hindustan International,hotel,Acharya Jagadish Chandra Bose Road,primary,45.73694485753094,22.5409048,88.3516112,Manual inspection,Hotel Hindustan International
+Fabindia,clothes,Loudon Street,secondary,47.75959671009619,22.545364,88.3563273,Manual inspection,Fabindia
+Modern Toys Company,toys,Bertram Street,tertiary,49.277040824152216,22.5608051,88.3526582,Manual inspection,Modern Toys Company
+Park Communications,copyshop,Mirza Ghalib Street,secondary,50.245607908804374,22.5539771,88.3531125,Manual inspection,Park Communications
+Desires,beauty,Mirza Ghalib Street,secondary,53.736134119040386,22.5538958,88.3530368,Manual inspection,Desires
+Taj Ladge,hotel,Collin Street,residential,54.92548573163635,22.5573644,88.3562675,Manual inspection,Taj Ladge
+Artsy Coffee & Culture,cafe,Acharya Jagadish Chandra Bose Road,primary,57.2669194110901,22.5406686,88.3539831,Manual inspection,Artsy Coffee & Culture
+,toys,Mayo Road,secondary,58.65946909048345,22.5563297,88.3493532,Manual inspection,Unnamed location
+The Oberoi Grand,hotel,Bertram Street,tertiary,65.66573328444275,22.5614349,88.3516421,Manual inspection,The Oberoi Grand
+,copyshop,Park Street,secondary,66.81595113974055,22.553846,88.3525391,Manual inspection,Unnamed location
+,copyshop,Park Street,secondary,69.4526833723186,22.5538444,88.3525757,Manual inspection,Unnamed location
+Bombastic Supper Club,restaurant,Park Street,secondary,70.70107078910836,22.5511267,88.3532356,Manual inspection,Bombastic Supper Club
+Cozy Box,restaurant,Park Street,secondary,73.7443796540518,22.5510916,88.3532285,Manual inspection,Cozy Box
+Papaya,restaurant,Park Street,secondary,76.42914718023603,22.5510609,88.353222,Manual inspection,Papaya
+Nahoum and Sons,confectionery,Fenwick Bazar Street,residential,80.97244933448808,22.5601639,88.3529781,Manual inspection,Nahoum and Sons
+Pragjyotika,furniture,Anandi Lal Poddar Sarani,tertiary,93.32432250772368,22.5499094,88.3510998,Manual inspection,Pragjyotika
+Red Arrow Residency,hotel,Acharya Jagadish Chandra Bose Road,primary,98.7706195737396,22.5405835,88.3483623,Manual inspection,Red Arrow Residency
