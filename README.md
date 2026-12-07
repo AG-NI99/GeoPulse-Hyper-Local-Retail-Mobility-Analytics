@@ -230,3 +230,13 @@ Hotel	16	15	6
 Fast food	14	12	10
 
 Output: GeoPulse_Category_RoadType_Heatmap.png.
+
+# 2nd december 2026
+Work completed:
+- Created a cross-tabulation named road_category_counts.
+- Organised 347 business locations across 57 business categories.
+- Calculated category counts for individual roads.
+- Started identifying the dominant business category for each road.
+- Calculated the dominant category count and total business locations per road.
+- Sorted the results by total business locations.
+Main objective: Understand which types of businesses dominate different roads in the Kolkata study area.
