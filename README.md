@@ -240,3 +240,6 @@ Work completed:
 - Calculated the dominant category count and total business locations per road.
 - Sorted the results by total business locations.
 Main objective: Understand which types of businesses dominate different roads in the Kolkata study area.
+
+# 3rd december 2026
+Performed Business Concentration Pareto Analysis for the GeoPulse project. Used road-wise business distribution data to rank roads by the number of mapped business locations. Calculated cumulative counts and cumulative percentages to understand how businesses are concentrated across the study area. Applied the Pareto principle to prepare for identifying the roads accounting for approximately 80% of mapped business locations.Identified the roads accounting for approximately 80% of mapped business locations through Pareto analysis. Out of 59 analysed roads, 19 roads covered 279 out of 347 business locations, representing 80.40% of the total dataset. This helped identify the roads with the highest concentration of mapped businesses in the study area.
