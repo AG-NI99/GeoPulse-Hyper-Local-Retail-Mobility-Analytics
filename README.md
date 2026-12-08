@@ -243,3 +243,19 @@ Main objective: Understand which types of businesses dominate different roads in
 
 # 3rd december 2026
 Performed Business Concentration Pareto Analysis for the GeoPulse project. Used road-wise business distribution data to rank roads by the number of mapped business locations. Calculated cumulative counts and cumulative percentages to understand how businesses are concentrated across the study area. Applied the Pareto principle to prepare for identifying the roads accounting for approximately 80% of mapped business locations.Identified the roads accounting for approximately 80% of mapped business locations through Pareto analysis. Out of 59 analysed roads, 19 roads covered 279 out of 347 business locations, representing 80.40% of the total dataset. This helped identify the roads with the highest concentration of mapped businesses in the study area.
+
+# 4th december 2026
+Work Completed:
+Performed a detailed analysis of the 347 mapped business locations to understand the distribution of business categories across the selected Park Street study area in Kolkata.
+
+Technical Details / Results:
+- Analysed 57 business categories.
+- Restaurants: 70 (20.17%).
+- Hotels: 55 (15.85%).
+- Fast-food outlets: 42 (12.10%).
+- The three largest categories represented approximately 48.13% of all mapped locations.
+Key Finding:
+Food and hospitality-related businesses form a significant part of the mapped commercial landscape.
+
+What I Learned:
+Learned how to use Python and Pandas for category-wise aggregation, frequency analysis and percentage calculations.
