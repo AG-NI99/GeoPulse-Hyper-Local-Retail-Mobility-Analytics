@@ -259,3 +259,19 @@ Food and hospitality-related businesses form a significant part of the mapped co
 
 What I Learned:
 Learned how to use Python and Pandas for category-wise aggregation, frequency analysis and percentage calculations.
+
+# 5th december 2026
+Work Completed:
+Created a visual representation of the business category distribution to make the analytical findings easier to understand and interpret.
+
+Technical Details:
+- Used Python for data visualization.
+- Generated a horizontal bar chart showing the top 15 business categories.
+- Compared category-wise business counts.
+- Saved the chart as GeoPulse_Top_15_Category_Analysis.png.
+- Exported the visualization at 300 DPI for high-quality reporting.
+Key Finding:
+Restaurants, hotels and fast-food outlets were among the most prominent business categories in the study area.
+
+What I Learned:
+Learned how to convert analytical results into clear visual insights using Python charts.
