@@ -275,3 +275,20 @@ Restaurants, hotels and fast-food outlets were among the most prominent business
 
 What I Learned:
 Learned how to convert analytical results into clear visual insights using Python charts.
+###
+Work Completed:
+Consolidated the key findings from business category analysis and road-wise distribution to understand the commercial concentration across the Park Street study area.
+
+Technical Details / Results:
+- Total mapped business locations: 347.
+- Food and hospitality-related locations: 167 (48.13%).
+- Top 5 roads contained 161 locations (46.40%).
+- Top 10 roads contained 216 locations (62.25%).
+- Analysed 59 unique nearest roads.
+- All 347 business locations received a nearest-road match.
+- Most common road types included secondary (143), tertiary (83) and residential (46).
+Key Finding:
+Business locations were concentrated along a relatively small number of roads, with the top 10 roads accounting for 62.25% of mapped locations.
+
+What I Learned:
+Learned how to combine category-wise and road-wise findings to identify spatial patterns in commercial activity.
